@@ -6,6 +6,7 @@ Welcome to MarsEngine User Guide!!
 * <a href="">Prerequisites<a>
 * <a href="">Architecture of MarsEngine<a>
 * <a href="">How to Build MarsEngine?<a>
+* <a href="">Sponsor Us</a>
 
 ## Using MarsEngine
 
