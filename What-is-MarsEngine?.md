@@ -9,4 +9,4 @@ MarsEngine is a **_Open-Source 3D Creative Engine_**. Its been about 6 months pa
 
 Stay tuned for more updates!!
 
-Sponsor Us: <a href=""></a>
+Feel free to <a href="">Sponsor Us</a>
