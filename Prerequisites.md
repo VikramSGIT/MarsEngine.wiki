@@ -12,6 +12,5 @@ MarsEngine is currently just a library that has no in-build Editor (future goals
 :white_check_mark: : Under Testing <br>
 :x:                : Not Recommenced 
 
-This is all you need for using MarsEngine.
-
+This is all you need for using MarsEngine. <br>
 Keep it simple!!
