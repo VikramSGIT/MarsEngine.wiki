@@ -1,4 +1,4 @@
-MarsEngine is currently just a library which has no in-build Editor (one of our future goals). So we suggest you to use:
+MarsEngine is currently just a library that has no in-build Editor (future goals). So we suggest you use:
 
   |                |         Windows           |    Linux    |     Mac     |
   | :------------: |         :----:            |    :---:    |   :-----:   |
@@ -12,4 +12,5 @@ MarsEngine is currently just a library which has no in-build Editor (one of our 
 :white_check_mark: : Under Testing <br>
 :x:                : Not Recommenced 
 
-This is all you need for using MarsEngine, Keep it simple!!
+This is all you need for using MarsEngine.
+Keep it simple!!
