@@ -2,7 +2,7 @@
 <img src="https://github.com/VikramSGIT/MarsEngine/blob/master/Branding/MarsEngine/MarsEngine.png" width="400">
 </p>
 
-MarsEngine is an **_Open-Source 3D Creative Engine_**. Its been about 6 months since MarsEngine was created. Our main goals for the MarsEngine are to be a light-weight and easy-to-use simulation engine. At the same time we manage to provide a rapid Game development and 3D Rendering Environment.
+MarsEngine is an **_Open-Source 3D Creative Engine_**. Its been about 6 months since MarsEngine was created. MarsEngine is made to be a light-weight and easy-to-use game engine. At the same time we manage to provide a rapid Game development and 3D Rendering Environment.
 
 ## Key Features ###
 
@@ -13,4 +13,4 @@ MarsEngine is an **_Open-Source 3D Creative Engine_**. Its been about 6 months s
 
 Stay tuned for more updates!!
 
-Feel free to <a href="Sponsor-Us">Sponsor Us</a>!!
+Wanna <a href="Sponsor-Us">Sponsor Us</a>??
