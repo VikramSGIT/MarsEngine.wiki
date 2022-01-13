@@ -1,1 +1,1 @@
-Please Feel Free to <a href="Sponsor-Us">Sponsor Us</a>!!
+Wanna <a href="Sponsor-Us">Sponsor Us</a>!!
